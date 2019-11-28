@@ -1,4 +1,3 @@
-Security Create ldap server
 
 
 Download ldap package:
