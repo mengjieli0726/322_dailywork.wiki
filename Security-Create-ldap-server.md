@@ -351,3 +351,25 @@ adding new entry "uid=nogroupuser,ou=people,dc=ibm,dc=com"
 ^C
 ```
 About the `ldapadd` content , you can find this link `https://raw.github.ibm.com/IBMPrivateCloud/security-test-automation/master/docs/openldap/isl_users.ldif?token=AADyK5JjmZYfKdQg_DhBPtC76GAor8zeks5d5lRnwA%3D%3D`
+
+After finish all above, exit from pod and add ldap with the below ldap info:
+
+```
+"LDAP_ID": "openLDAP",
+"LDAP_REALM": "openLDAPRealm",
+"LDAP_HOST": "10.131.0.12",
+"LDAP_PORT": "389",
+"URL: ldap://10.131.0.12:389
+"LDAP_PROTOCOL":"ldap",
+"LDAP_IGNORECASE": "false",
+"LDAP_BASEDN": "dc=ibm,dc=com",
+"LDAP_BINDDN": "cn=admin,dc=ibm,dc=com",
+"LDAP_BINDPASSWORD": "Passw0rd",
+"LDAP_TYPE": "Custom",
+"LDAP_USERFILTER": "objectclass=person",
+"LDAP_GROUPFILTER": "objectclass=groupOfUniqueNames",
+"LDAP_USERIDMAP": "*:uid",
+"LDAP_GROUPIDMAP": "*:cn",
+"LDAP_GROUPMEMBERIDMAP": "groupOfUniqueNames:uniquemember"
+}
+```
